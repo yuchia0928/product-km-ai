@@ -1,0 +1,27 @@
+請將原始產品資料整理成統一知識 chunk。
+
+每筆資料必須符合以下欄位：
+- id
+- source_type：line / blog / catalog_pdf
+- source_title
+- source_url
+- source_file
+- source_page
+- source_date
+- product_category
+- product_name
+- model_no
+- issue_type
+- question
+- answer
+- content
+- keywords
+- reviewed
+- confidential_level
+- last_updated
+
+整理原則：
+1. LINE 對話若看起來是 PM 或標準答案，reviewed 可先標示為 false，等待人工確認。
+2. PDF 產品目錄規格視為正式規格，reviewed 預設為 true。
+3. Blog KM 文章可作為補充知識，reviewed 預設為 true。
+4. 無法判斷的欄位請留空，不要猜測。
